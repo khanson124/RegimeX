@@ -32,3 +32,9 @@ research-datasets/xau-risk-cap-comparison/*_latest.md
 # Generated XAUUSD session-hours comparison reports (regenerate via replayXauSessionHoursComparison.ts)
 research-datasets/xau-session-hours-comparison/*.json
 research-datasets/xau-session-hours-comparison/*_latest.md
+
+# Multi-symbol screen artifacts (server-generated research data)
+research-datasets/*_mt5_*_candles.jsonl
+research-datasets/*_mt5_symbol_contract.json
+research-datasets/symbol_screen_latest.json
+research-datasets/symbol_screen_latest.md

@@ -2,7 +2,7 @@
  * XAUUSD timeframe viability research (1m / 5m / production+research 15m).
  * No strategy mutation, no production interval changes, no enablement.
  */
-import { type Candle } from "@regimex/shared";
+import { type Candle, type InstrumentMetadata } from "@regimex/shared";
 import { CfdBacktester } from "../backtest/cfdBacktester.js";
 import { type CfdSimulatedTrade } from "../backtest/cfdMetrics.js";
 import { extractFeatures } from "../features/featureExtractor.js";
@@ -46,6 +46,9 @@ export type TimeframeViabilityClass =
   | "TOO_SPARSE"
   | "UNSTABLE";
 
+/** Builds the simulated instrument for a cost profile (defaults to XAUUSD). */
+export type ResearchInstrumentFactory = (spreadBps: number, slippageBps: number) => InstrumentMetadata;
+
 const MIN_ADEQUATE_TRADES = 50;
 const MIN_HOLDOUT_IDEAL = 50;
 
@@ -61,7 +64,8 @@ async function runStrategyOnCandles(
   candles: ReadonlyArray<Candle>,
   strategyId: string,
   spreadBps: number,
-  slippageBps: number
+  slippageBps: number,
+  instrumentFor: ResearchInstrumentFactory = xauUsdResearchInstrument
 ): Promise<{ metrics: SplitMetrics; trades: CfdSimulatedTrade[] }> {
   const spec = listBenchmarkStrategies([strategyId])[0];
   if (!spec) throw new Error(`Unknown strategy ${strategyId}`);
@@ -70,7 +74,7 @@ async function runStrategyOnCandles(
     riskPerTradePercent: 0.5,
     minRiskRewardRatio: 1.5,
     maxHoldBars: 60,
-    instrument: xauUsdResearchInstrument(spreadBps, slippageBps),
+    instrument: instrumentFor(spreadBps, slippageBps),
     strategies: [{ strategy: spec.strategy, parameters: { ...spec.parameters } }],
     testSplit: 0
   }).run([...candles]);
@@ -81,7 +85,8 @@ export async function runWeeklyStrategyMatrixOnTimeframe(
   weeks: ReadonlyArray<XauUsdWeeklySegment>,
   timeframe: ResearchCandleInterval,
   strategyIds: ReadonlyArray<string>,
-  profiles: ReadonlyArray<XauUsdCostProfile>
+  profiles: ReadonlyArray<XauUsdCostProfile>,
+  instrumentFor?: ResearchInstrumentFactory
 ): Promise<WeeklyStrategyResult[]> {
   const usable = weeks.filter((w) => w.usable);
   const out: WeeklyStrategyResult[] = [];
@@ -93,7 +98,8 @@ export async function runWeeklyStrategyMatrixOnTimeframe(
           tfCandles,
           strategyId,
           profile.spreadBps,
-          profile.slippageBps
+          profile.slippageBps,
+          instrumentFor
         );
         out.push({
           segmentId: week.segmentId,
@@ -113,12 +119,19 @@ export async function runWeeksPooledOnTimeframe(
   timeframe: ResearchCandleInterval,
   strategyId: string,
   spreadBps: number,
-  slippageBps: number
+  slippageBps: number,
+  instrumentFor?: ResearchInstrumentFactory
 ): Promise<{ metrics: SplitMetrics; trades: CfdSimulatedTrade[] }> {
   const allTrades: CfdSimulatedTrade[] = [];
   for (const w of weeks) {
     const tfCandles = candlesForResearchTimeframe(w.candles, timeframe);
-    const { trades } = await runStrategyOnCandles(tfCandles, strategyId, spreadBps, slippageBps);
+    const { trades } = await runStrategyOnCandles(
+      tfCandles,
+      strategyId,
+      spreadBps,
+      slippageBps,
+      instrumentFor
+    );
     allTrades.push(...trades);
   }
   return { metrics: summarizeTrades(allTrades), trades: allTrades };
@@ -335,6 +348,7 @@ export async function evaluateStrategyTimeframe(input: {
   profiles: ReadonlyArray<XauUsdCostProfile>;
   weeklyRows: ReadonlyArray<WeeklyStrategyResult>;
   observedSpreadBps: number;
+  instrumentFor?: ResearchInstrumentFactory;
 }): Promise<StrategyTimeframeBundle> {
   const observedId: XauUsdCostProfileId = "OBSERVED_SPREAD_ONLY";
   const weeklyObserved = input.weeklyRows.filter(
@@ -354,14 +368,16 @@ export async function evaluateStrategyTimeframe(input: {
       input.timeframe,
       input.strategyId,
       input.observedSpreadBps,
-      0
+      0,
+      input.instrumentFor
     ),
     runWeeksPooledOnTimeframe(
       chrono.holdoutWeeks,
       input.timeframe,
       input.strategyId,
       input.observedSpreadBps,
-      0
+      0,
+      input.instrumentFor
     )
   ]);
 
