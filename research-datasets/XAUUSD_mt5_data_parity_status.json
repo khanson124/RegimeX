@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-09-08T15:53:28.849Z",
+  "generatedAt": "2026-11-30T14:34:42.625Z",
   "brokerSymbol": "XAUUSD",
   "historicalApiSymbol": "frxXAUUSD",
   "timestampSemantics": "openTimeMs UTC = (brokerServerOpen - (TimeCurrent-TimeGMT at fetch)) * 1000",

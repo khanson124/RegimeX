@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-09-08T14:29:59.306Z",
+  "generatedAt": "2026-11-30T14:35:19.934Z",
   "strategyId": "xau-mtf-structure-momentum-v1",
   "defaults": {
     "executionTimeframe": "5m",
@@ -20,7 +20,8 @@
   },
   "productionIntervals": [
     "1m",
-    "5m"
+    "5m",
+    "15m"
   ],
   "usableWeeks": 15,
   "spread": {

@@ -3,7 +3,7 @@
     "profileId": "R10_MT5_DEMO_EMPIRICAL_COST_PROFILE",
     "symbol": "R_10",
     "venue": "MT5_DEMO",
-    "createdAt": "2026-09-07T23:44:23.808Z",
+    "createdAt": "2026-11-30T14:34:25.456Z",
     "spread": {
       "sampleCount": 0,
       "okCount": 0,
@@ -206,7 +206,14 @@
       "Entry slippage sufficiency=NONE (need ≥20 OK timed samples for SUFFICIENT)."
     ]
   },
-  "holdoutStartIso": "2026-07-29T00:04:00.000Z",
+  "dataAvailability": {
+    "totalInDb": 189628,
+    "historyApiCount": 186577,
+    "loaded": 186577,
+    "loadSourcePreference": "HISTORY_API",
+    "note": "Loaded HISTORY_API R_10 1m only (research provenance)"
+  },
+  "holdoutStartIso": "2026-07-30T21:12:00.000Z",
   "profilesUsed": [
     {
       "label": "ZERO",
@@ -220,7 +227,7 @@
     }
   ],
   "comparison": {
-    "holdoutStartOpenTime": 1785283440000,
+    "holdoutStartOpenTime": 1785445920000,
     "rows": [
       {
         "strategyId": "breakout-momentum-v1",
@@ -228,13 +235,41 @@
         "profileLabel": "LEGACY_8_3",
         "spreadBps": 8,
         "slippageBps": 3,
-        "trades": 391,
-        "winRate": 0.0946,
-        "profitFactor": 0.028,
-        "expectancyR": -0.7702,
-        "netR": -301.1666,
-        "maxDrawdownPercent": 0.6926672699366566,
-        "costDragR": 0.3784
+        "trades": 420,
+        "winRate": 0.0952,
+        "profitFactor": 0.0335,
+        "expectancyR": -0.7413,
+        "netR": -311.3578,
+        "maxDrawdownPercent": 0.700814,
+        "costDragR": 0.37855,
+        "directionalDiagnostics": {
+          "BUY": {
+            "trades": 217,
+            "wins": 21,
+            "losses": 196,
+            "winRate": 0.0967741935483871,
+            "profitFactor": 0.03928087607471896,
+            "expectancyR": -0.7363539170506913,
+            "netR": -159.7888,
+            "averageGrossR": -0.35501797235023036,
+            "medianBarsHeld": 60,
+            "medianStopDistanceAtr": 9.120268809364887,
+            "medianTargetDistanceAtr": 18.24053761873067
+          },
+          "SELL": {
+            "trades": 203,
+            "wins": 19,
+            "losses": 184,
+            "winRate": 0.09359605911330049,
+            "profitFactor": 0.027427707513003052,
+            "expectancyR": -0.7466453201970445,
+            "netR": -151.56900000000005,
+            "averageGrossR": -0.3594216748768473,
+            "medianBarsHeld": 60,
+            "medianStopDistanceAtr": 8.881405554343884,
+            "medianTargetDistanceAtr": 17.762811108685966
+          }
+        }
       },
       {
         "strategyId": "breakout-momentum-v1",
@@ -242,13 +277,41 @@
         "profileLabel": "ZERO",
         "spreadBps": 0,
         "slippageBps": 0,
-        "trades": 493,
-        "winRate": 0.503,
-        "profitFactor": 1.1044,
-        "expectancyR": 0.0368,
-        "netR": 18.1348,
-        "maxDrawdownPercent": 0.058277094596023635,
-        "costDragR": 0
+        "trades": 504,
+        "winRate": 0.496,
+        "profitFactor": 1.0804,
+        "expectancyR": 0.0284,
+        "netR": 14.3156,
+        "maxDrawdownPercent": 0.05806703432529084,
+        "costDragR": 0,
+        "directionalDiagnostics": {
+          "BUY": {
+            "trades": 250,
+            "wins": 128,
+            "losses": 122,
+            "winRate": 0.512,
+            "profitFactor": 1.1533023555639113,
+            "expectancyR": 0.0489324,
+            "netR": 12.2331,
+            "averageGrossR": 0.0489324,
+            "medianBarsHeld": 60,
+            "medianStopDistanceAtr": 6.094170380209992,
+            "medianTargetDistanceAtr": 12.188340760419983
+          },
+          "SELL": {
+            "trades": 254,
+            "wins": 122,
+            "losses": 132,
+            "winRate": 0.48031496062992124,
+            "profitFactor": 1.018295222100702,
+            "expectancyR": 0.008198818897637798,
+            "netR": 2.0825000000000005,
+            "averageGrossR": 0.008198818897637798,
+            "medianBarsHeld": 60,
+            "medianStopDistanceAtr": 5.889855113512471,
+            "medianTargetDistanceAtr": 11.779710227024971
+          }
+        }
       },
       {
         "strategyId": "breakout-momentum-v1",
@@ -256,13 +319,41 @@
         "profileLabel": "LEGACY_8_3",
         "spreadBps": 8,
         "slippageBps": 3,
-        "trades": 135,
-        "winRate": 0.1704,
-        "profitFactor": 0.0867,
-        "expectancyR": -0.4043,
-        "netR": -54.5822,
-        "maxDrawdownPercent": 0.18089293730323214,
-        "costDragR": 0.209
+        "trades": 132,
+        "winRate": 0.1591,
+        "profitFactor": 0.0786,
+        "expectancyR": -0.427,
+        "netR": -56.3705,
+        "maxDrawdownPercent": 0.184695,
+        "costDragR": 0.21005000000000001,
+        "directionalDiagnostics": {
+          "BUY": {
+            "trades": 62,
+            "wins": 9,
+            "losses": 53,
+            "winRate": 0.14516129032258066,
+            "profitFactor": 0.07515532765552145,
+            "expectancyR": -0.41176612903225807,
+            "netR": -25.5295,
+            "averageGrossR": -0.19214032258064512,
+            "medianBarsHeld": 24,
+            "medianStopDistanceAtr": 6.995608492260054,
+            "medianTargetDistanceAtr": 13.991216984520488
+          },
+          "SELL": {
+            "trades": 70,
+            "wins": 12,
+            "losses": 58,
+            "winRate": 0.17142857142857143,
+            "profitFactor": 0.08140347691888702,
+            "expectancyR": -0.4405857142857142,
+            "netR": -30.840999999999994,
+            "averageGrossR": -0.22819285714285717,
+            "medianBarsHeld": 24,
+            "medianStopDistanceAtr": 6.912856620619395,
+            "medianTargetDistanceAtr": 13.825713241238997
+          }
+        }
       },
       {
         "strategyId": "breakout-momentum-v1",
@@ -270,13 +361,41 @@
         "profileLabel": "ZERO",
         "spreadBps": 0,
         "slippageBps": 0,
-        "trades": 141,
-        "winRate": 0.5248,
-        "profitFactor": 1.045,
-        "expectancyR": 0.0138,
-        "netR": 1.9407,
-        "maxDrawdownPercent": 0.0385314153047057,
-        "costDragR": 0
+        "trades": 138,
+        "winRate": 0.5072,
+        "profitFactor": 0.9544,
+        "expectancyR": -0.0123,
+        "netR": -1.7034,
+        "maxDrawdownPercent": 0.03704587095229101,
+        "costDragR": 0,
+        "directionalDiagnostics": {
+          "BUY": {
+            "trades": 63,
+            "wins": 34,
+            "losses": 29,
+            "winRate": 0.5396825396825397,
+            "profitFactor": 1.081000619392995,
+            "expectancyR": 0.026412698412698395,
+            "netR": 1.6639999999999988,
+            "averageGrossR": 0.026412698412698395,
+            "medianBarsHeld": 24,
+            "medianStopDistanceAtr": 5.562133344035859,
+            "medianTargetDistanceAtr": 11.124266688071717
+          },
+          "SELL": {
+            "trades": 75,
+            "wins": 36,
+            "losses": 39,
+            "winRate": 0.48,
+            "profitFactor": 0.861551769639035,
+            "expectancyR": -0.04489866666666665,
+            "netR": -3.3673999999999986,
+            "averageGrossR": -0.04489866666666665,
+            "medianBarsHeld": 24,
+            "medianStopDistanceAtr": 5.5462890807516585,
+            "medianTargetDistanceAtr": 11.092578161502532
+          }
+        }
       },
       {
         "strategyId": "squeeze-breakout-v1",
@@ -284,13 +403,41 @@
         "profileLabel": "LEGACY_8_3",
         "spreadBps": 8,
         "slippageBps": 3,
-        "trades": 344,
-        "winRate": 0.1221,
-        "profitFactor": 0.0415,
-        "expectancyR": -0.6926,
-        "netR": -238.2458,
-        "maxDrawdownPercent": 0.587609,
-        "costDragR": 0.3701
+        "trades": 355,
+        "winRate": 0.1183,
+        "profitFactor": 0.0381,
+        "expectancyR": -0.6898,
+        "netR": -244.8679,
+        "maxDrawdownPercent": 0.603612,
+        "costDragR": 0.3707,
+        "directionalDiagnostics": {
+          "BUY": {
+            "trades": 173,
+            "wins": 24,
+            "losses": 149,
+            "winRate": 0.13872832369942195,
+            "profitFactor": 0.04861538250079891,
+            "expectancyR": -0.6359092485549135,
+            "netR": -110.01230000000002,
+            "averageGrossR": -0.2675161849710983,
+            "medianBarsHeld": 60,
+            "medianStopDistanceAtr": 9.355264829610977,
+            "medianTargetDistanceAtr": 18.710529659221
+          },
+          "SELL": {
+            "trades": 182,
+            "wins": 18,
+            "losses": 164,
+            "winRate": 0.0989010989010989,
+            "profitFactor": 0.028923568904488602,
+            "expectancyR": -0.7409648351648352,
+            "netR": -134.8556,
+            "averageGrossR": -0.37501373626373646,
+            "medianBarsHeld": 60,
+            "medianStopDistanceAtr": 9.39349914213739,
+            "medianTargetDistanceAtr": 18.786998286976353
+          }
+        }
       },
       {
         "strategyId": "squeeze-breakout-v1",
@@ -298,13 +445,41 @@
         "profileLabel": "ZERO",
         "spreadBps": 0,
         "slippageBps": 0,
-        "trades": 351,
-        "winRate": 0.5157,
-        "profitFactor": 1.2149,
-        "expectancyR": 0.0641,
-        "netR": 22.4924,
-        "maxDrawdownPercent": 0.04844718810425649,
-        "costDragR": 0
+        "trades": 362,
+        "winRate": 0.5193,
+        "profitFactor": 1.2215,
+        "expectancyR": 0.0658,
+        "netR": 23.8028,
+        "maxDrawdownPercent": 0.04849652050084597,
+        "costDragR": 0,
+        "directionalDiagnostics": {
+          "BUY": {
+            "trades": 176,
+            "wins": 98,
+            "losses": 78,
+            "winRate": 0.5568181818181818,
+            "profitFactor": 1.537742554552562,
+            "expectancyR": 0.16094943181818186,
+            "netR": 28.327100000000005,
+            "averageGrossR": 0.16094943181818186,
+            "medianBarsHeld": 60,
+            "medianStopDistanceAtr": 5.893510704880976,
+            "medianTargetDistanceAtr": 11.787021412330546
+          },
+          "SELL": {
+            "trades": 186,
+            "wins": 90,
+            "losses": 96,
+            "winRate": 0.4838709677419355,
+            "profitFactor": 0.9549223298062488,
+            "expectancyR": -0.024324193548387107,
+            "netR": -4.524300000000002,
+            "averageGrossR": -0.024324193548387107,
+            "medianBarsHeld": 60,
+            "medianStopDistanceAtr": 5.9750902956622305,
+            "medianTargetDistanceAtr": 11.950180593899132
+          }
+        }
       },
       {
         "strategyId": "squeeze-breakout-v1",
@@ -312,27 +487,83 @@
         "profileLabel": "LEGACY_8_3",
         "spreadBps": 8,
         "slippageBps": 3,
-        "trades": 200,
-        "winRate": 0.185,
-        "profitFactor": 0.112,
-        "expectancyR": -0.4871,
-        "netR": -97.429,
-        "maxDrawdownPercent": 0.29207260322672135,
-        "costDragR": 0.24969999999999998
-      },
-      {
-        "strategyId": "squeeze-breakout-v1",
-        "timeframe": "5m",
-        "profileLabel": "ZERO",
-        "spreadBps": 0,
-        "slippageBps": 0,
         "trades": 202,
-        "winRate": 0.505,
-        "profitFactor": 1.091,
-        "expectancyR": 0.0223,
-        "netR": 4.5144,
-        "maxDrawdownPercent": 0.05217604203198719,
-        "costDragR": 0
+        "winRate": 0.1733,
+        "profitFactor": 0.0983,
+        "expectancyR": -0.5089,
+        "netR": -102.7946,
+        "maxDrawdownPercent": 0.305307,
+        "costDragR": 0.2502,
+        "directionalDiagnostics": {
+          "BUY": {
+            "trades": 101,
+            "wins": 19,
+            "losses": 82,
+            "winRate": 0.18811881188118812,
+            "profitFactor": 0.11282966849453156,
+            "expectancyR": -0.49413366336633646,
+            "netR": -49.907499999999985,
+            "averageGrossR": -0.2405772277227722,
+            "medianBarsHeld": 24,
+            "medianStopDistanceAtr": 5.848440343358523,
+            "medianTargetDistanceAtr": 11.696880686717046
+          },
+          "SELL": {
+            "trades": 101,
+            "wins": 16,
+            "losses": 85,
+            "winRate": 0.15841584158415842,
+            "profitFactor": 0.08457717163818675,
+            "expectancyR": -0.5236346534653468,
+            "netR": -52.88710000000002,
+            "averageGrossR": -0.27218415841584154,
+            "medianBarsHeld": 24,
+            "medianStopDistanceAtr": 5.9550010818228785,
+            "medianTargetDistanceAtr": 11.910002163645757
+          }
+        }
+      },
+      {
+        "strategyId": "squeeze-breakout-v1",
+        "timeframe": "5m",
+        "profileLabel": "ZERO",
+        "spreadBps": 0,
+        "slippageBps": 0,
+        "trades": 205,
+        "winRate": 0.4927,
+        "profitFactor": 1.0014,
+        "expectancyR": 0.0001,
+        "netR": 0.014,
+        "maxDrawdownPercent": 0.05357602965316184,
+        "costDragR": 0,
+        "directionalDiagnostics": {
+          "BUY": {
+            "trades": 103,
+            "wins": 53,
+            "losses": 50,
+            "winRate": 0.5145631067961165,
+            "profitFactor": 1.0867387722475084,
+            "expectancyR": 0.025295145631067963,
+            "netR": 2.6054000000000004,
+            "averageGrossR": 0.025295145631067963,
+            "medianBarsHeld": 24,
+            "medianStopDistanceAtr": 4.3681159186136505,
+            "medianTargetDistanceAtr": 8.73623183908212
+          },
+          "SELL": {
+            "trades": 102,
+            "wins": 48,
+            "losses": 53,
+            "winRate": 0.47058823529411764,
+            "profitFactor": 0.9198777902481604,
+            "expectancyR": -0.02540588235294117,
+            "netR": -2.5913999999999993,
+            "averageGrossR": -0.02540588235294117,
+            "medianBarsHeld": 24,
+            "medianStopDistanceAtr": 4.468958388623415,
+            "medianTargetDistanceAtr": 8.937916777247413
+          }
+        }
       }
     ],
     "notes": {
@@ -344,6 +575,14 @@
     }
   },
   "decision": "COST_CALIBRATION_BLOCKED_INSUFFICIENT_MT5_TELEMETRY",
+  "spreadSensitivityMetadata": {
+    "observedSpreadBpsUsed": null,
+    "sensitivityLabels": [],
+    "note": "SPREAD_OBS_SLIP_* rows are research-only sensitivity scenarios using observed median spread with assumed slippage. They are NOT empirical slippage estimates. Entry slippage telemetry remains inconclusive until reliable timed samples exist. These labels are not inserted into calibration.profiles.",
+    "slippageTelemetryInconclusive": true,
+    "notEmpiricalSlippageEstimates": true,
+    "notInsertedIntoCalibrationProfiles": true
+  },
   "confirmations": {
     "deployed": false,
     "strategyEnabled": false,

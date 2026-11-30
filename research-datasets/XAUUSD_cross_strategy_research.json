@@ -296,6 +296,150 @@
             "singleWindowDominated": true
           },
           "costDragHoldoutExpectancyR": 0
+        },
+        {
+          "strategyId": "xau-mtf-structure-momentum-v1",
+          "family": "trend_pullback",
+          "classification": "TOO_SPARSE",
+          "verdict": "TOO_SPARSE",
+          "costEdgeCase": "TOO_SPARSE_INCONCLUSIVE",
+          "zeroHoldout": {
+            "trades": 0,
+            "expectancyR": 0,
+            "profitFactor": null,
+            "netR": 0,
+            "sample": "VERY_LOW_SAMPLE"
+          },
+          "observedSpreadHoldout": {
+            "trades": 0,
+            "expectancyR": 0,
+            "profitFactor": null,
+            "netR": 0,
+            "sample": "VERY_LOW_SAMPLE"
+          },
+          "zeroDev": {
+            "trades": 0,
+            "expectancyR": 0
+          },
+          "wf": {
+            "windows": 0,
+            "percentPositiveExpectancy": 0,
+            "percentProfitFactorAboveOne": 0,
+            "medianExpectancyR": 0,
+            "worstExpectancyR": 0,
+            "bestExpectancyR": 0,
+            "totalOosTrades": 0,
+            "singleWindowDominated": false
+          },
+          "costDragHoldoutExpectancyR": 0
+        },
+        {
+          "strategyId": "xau-trend-breakout-v2",
+          "family": "breakout_momentum",
+          "classification": "TOO_SPARSE",
+          "verdict": "TOO_SPARSE",
+          "costEdgeCase": "TOO_SPARSE_INCONCLUSIVE",
+          "zeroHoldout": {
+            "trades": 0,
+            "expectancyR": 0,
+            "profitFactor": null,
+            "netR": 0,
+            "sample": "VERY_LOW_SAMPLE"
+          },
+          "observedSpreadHoldout": {
+            "trades": 0,
+            "expectancyR": 0,
+            "profitFactor": null,
+            "netR": 0,
+            "sample": "VERY_LOW_SAMPLE"
+          },
+          "zeroDev": {
+            "trades": 0,
+            "expectancyR": 0
+          },
+          "wf": {
+            "windows": 0,
+            "percentPositiveExpectancy": 0,
+            "percentProfitFactorAboveOne": 0,
+            "medianExpectancyR": 0,
+            "worstExpectancyR": 0,
+            "bestExpectancyR": 0,
+            "totalOosTrades": 0,
+            "singleWindowDominated": false
+          },
+          "costDragHoldoutExpectancyR": 0
+        },
+        {
+          "strategyId": "xau-trend-pullback-v1",
+          "family": "trend_pullback",
+          "classification": "TOO_SPARSE",
+          "verdict": "TOO_SPARSE",
+          "costEdgeCase": "TOO_SPARSE_INCONCLUSIVE",
+          "zeroHoldout": {
+            "trades": 0,
+            "expectancyR": 0,
+            "profitFactor": null,
+            "netR": 0,
+            "sample": "VERY_LOW_SAMPLE"
+          },
+          "observedSpreadHoldout": {
+            "trades": 0,
+            "expectancyR": 0,
+            "profitFactor": null,
+            "netR": 0,
+            "sample": "VERY_LOW_SAMPLE"
+          },
+          "zeroDev": {
+            "trades": 0,
+            "expectancyR": 0
+          },
+          "wf": {
+            "windows": 0,
+            "percentPositiveExpectancy": 0,
+            "percentProfitFactorAboveOne": 0,
+            "medianExpectancyR": 0,
+            "worstExpectancyR": 0,
+            "bestExpectancyR": 0,
+            "totalOosTrades": 0,
+            "singleWindowDominated": false
+          },
+          "costDragHoldoutExpectancyR": 0
+        },
+        {
+          "strategyId": "xau-volatility-expansion-retest-v1",
+          "family": "breakout_momentum",
+          "classification": "TOO_SPARSE",
+          "verdict": "TOO_SPARSE",
+          "costEdgeCase": "TOO_SPARSE_INCONCLUSIVE",
+          "zeroHoldout": {
+            "trades": 0,
+            "expectancyR": 0,
+            "profitFactor": null,
+            "netR": 0,
+            "sample": "VERY_LOW_SAMPLE"
+          },
+          "observedSpreadHoldout": {
+            "trades": 0,
+            "expectancyR": 0,
+            "profitFactor": null,
+            "netR": 0,
+            "sample": "VERY_LOW_SAMPLE"
+          },
+          "zeroDev": {
+            "trades": 0,
+            "expectancyR": 0
+          },
+          "wf": {
+            "windows": 0,
+            "percentPositiveExpectancy": 0,
+            "percentProfitFactorAboveOne": 0,
+            "medianExpectancyR": 0,
+            "worstExpectancyR": 0,
+            "bestExpectancyR": 0,
+            "totalOosTrades": 0,
+            "singleWindowDominated": false
+          },
+          "costDragHoldoutExpectancyR": 0
         }
       ],
       "rankings": {
@@ -304,6 +448,10 @@
           "ema-pullback-v1",
           "squeeze-breakout-v1",
           "bollinger-reversion-v1",
+          "xau-mtf-structure-momentum-v1",
+          "xau-trend-breakout-v2",
+          "xau-trend-pullback-v1",
+          "xau-volatility-expansion-retest-v1",
           "breakout-momentum-v1",
           "trend-structure-pullback-v2"
         ],
@@ -313,7 +461,11 @@
           "squeeze-breakout-v1",
           "trend-structure-pullback-v2",
           "breakout-momentum-v1",
-          "bollinger-reversion-v1"
+          "bollinger-reversion-v1",
+          "xau-mtf-structure-momentum-v1",
+          "xau-trend-breakout-v2",
+          "xau-trend-pullback-v1",
+          "xau-volatility-expansion-retest-v1"
         ],
         "walkForwardStability": [
           "squeeze-breakout-v1",
@@ -321,7 +473,11 @@
           "ema-pullback-v1",
           "trend-structure-pullback-v1",
           "trend-structure-pullback-v2",
-          "bollinger-reversion-v1"
+          "bollinger-reversion-v1",
+          "xau-mtf-structure-momentum-v1",
+          "xau-trend-breakout-v2",
+          "xau-trend-pullback-v1",
+          "xau-volatility-expansion-retest-v1"
         ],
         "costRobustness": [
           "bollinger-reversion-v1",
@@ -329,7 +485,11 @@
           "ema-pullback-v1",
           "squeeze-breakout-v1",
           "trend-structure-pullback-v1",
-          "trend-structure-pullback-v2"
+          "trend-structure-pullback-v2",
+          "xau-mtf-structure-momentum-v1",
+          "xau-trend-breakout-v2",
+          "xau-trend-pullback-v1",
+          "xau-volatility-expansion-retest-v1"
         ],
         "tradeCountAdequacy": [
           "ema-pullback-v1",
@@ -337,7 +497,11 @@
           "breakout-momentum-v1",
           "trend-structure-pullback-v2",
           "trend-structure-pullback-v1",
-          "bollinger-reversion-v1"
+          "bollinger-reversion-v1",
+          "xau-mtf-structure-momentum-v1",
+          "xau-trend-breakout-v2",
+          "xau-trend-pullback-v1",
+          "xau-volatility-expansion-retest-v1"
         ],
         "overallResearch": [
           "squeeze-breakout-v1",
@@ -345,6 +509,10 @@
           "breakout-momentum-v1",
           "trend-structure-pullback-v1",
           "bollinger-reversion-v1",
+          "xau-mtf-structure-momentum-v1",
+          "xau-trend-breakout-v2",
+          "xau-trend-pullback-v1",
+          "xau-volatility-expansion-retest-v1",
           "trend-structure-pullback-v2"
         ]
       },
@@ -585,6 +753,150 @@
             "singleWindowDominated": false
           },
           "costDragHoldoutExpectancyR": 0.0808
+        },
+        {
+          "strategyId": "xau-mtf-structure-momentum-v1",
+          "family": "trend_pullback",
+          "classification": "TOO_SPARSE",
+          "verdict": "TOO_SPARSE",
+          "costEdgeCase": "TOO_SPARSE_INCONCLUSIVE",
+          "zeroHoldout": {
+            "trades": 0,
+            "expectancyR": 0,
+            "profitFactor": null,
+            "netR": 0,
+            "sample": "VERY_LOW_SAMPLE"
+          },
+          "observedSpreadHoldout": {
+            "trades": 0,
+            "expectancyR": 0,
+            "profitFactor": null,
+            "netR": 0,
+            "sample": "VERY_LOW_SAMPLE"
+          },
+          "zeroDev": {
+            "trades": 0,
+            "expectancyR": 0
+          },
+          "wf": {
+            "windows": 0,
+            "percentPositiveExpectancy": 0,
+            "percentProfitFactorAboveOne": 0,
+            "medianExpectancyR": 0,
+            "worstExpectancyR": 0,
+            "bestExpectancyR": 0,
+            "totalOosTrades": 0,
+            "singleWindowDominated": false
+          },
+          "costDragHoldoutExpectancyR": 0
+        },
+        {
+          "strategyId": "xau-trend-breakout-v2",
+          "family": "breakout_momentum",
+          "classification": "TOO_SPARSE",
+          "verdict": "TOO_SPARSE",
+          "costEdgeCase": "TOO_SPARSE_INCONCLUSIVE",
+          "zeroHoldout": {
+            "trades": 0,
+            "expectancyR": 0,
+            "profitFactor": null,
+            "netR": 0,
+            "sample": "VERY_LOW_SAMPLE"
+          },
+          "observedSpreadHoldout": {
+            "trades": 0,
+            "expectancyR": 0,
+            "profitFactor": null,
+            "netR": 0,
+            "sample": "VERY_LOW_SAMPLE"
+          },
+          "zeroDev": {
+            "trades": 0,
+            "expectancyR": 0
+          },
+          "wf": {
+            "windows": 0,
+            "percentPositiveExpectancy": 0,
+            "percentProfitFactorAboveOne": 0,
+            "medianExpectancyR": 0,
+            "worstExpectancyR": 0,
+            "bestExpectancyR": 0,
+            "totalOosTrades": 0,
+            "singleWindowDominated": false
+          },
+          "costDragHoldoutExpectancyR": 0
+        },
+        {
+          "strategyId": "xau-trend-pullback-v1",
+          "family": "trend_pullback",
+          "classification": "TOO_SPARSE",
+          "verdict": "TOO_SPARSE",
+          "costEdgeCase": "TOO_SPARSE_INCONCLUSIVE",
+          "zeroHoldout": {
+            "trades": 0,
+            "expectancyR": 0,
+            "profitFactor": null,
+            "netR": 0,
+            "sample": "VERY_LOW_SAMPLE"
+          },
+          "observedSpreadHoldout": {
+            "trades": 0,
+            "expectancyR": 0,
+            "profitFactor": null,
+            "netR": 0,
+            "sample": "VERY_LOW_SAMPLE"
+          },
+          "zeroDev": {
+            "trades": 0,
+            "expectancyR": 0
+          },
+          "wf": {
+            "windows": 0,
+            "percentPositiveExpectancy": 0,
+            "percentProfitFactorAboveOne": 0,
+            "medianExpectancyR": 0,
+            "worstExpectancyR": 0,
+            "bestExpectancyR": 0,
+            "totalOosTrades": 0,
+            "singleWindowDominated": false
+          },
+          "costDragHoldoutExpectancyR": 0
+        },
+        {
+          "strategyId": "xau-volatility-expansion-retest-v1",
+          "family": "breakout_momentum",
+          "classification": "TOO_SPARSE",
+          "verdict": "TOO_SPARSE",
+          "costEdgeCase": "TOO_SPARSE_INCONCLUSIVE",
+          "zeroHoldout": {
+            "trades": 0,
+            "expectancyR": 0,
+            "profitFactor": null,
+            "netR": 0,
+            "sample": "VERY_LOW_SAMPLE"
+          },
+          "observedSpreadHoldout": {
+            "trades": 0,
+            "expectancyR": 0,
+            "profitFactor": null,
+            "netR": 0,
+            "sample": "VERY_LOW_SAMPLE"
+          },
+          "zeroDev": {
+            "trades": 0,
+            "expectancyR": 0
+          },
+          "wf": {
+            "windows": 0,
+            "percentPositiveExpectancy": 0,
+            "percentProfitFactorAboveOne": 0,
+            "medianExpectancyR": 0,
+            "worstExpectancyR": 0,
+            "bestExpectancyR": 0,
+            "totalOosTrades": 0,
+            "singleWindowDominated": false
+          },
+          "costDragHoldoutExpectancyR": 0
         }
       ],
       "rankings": {
@@ -593,6 +905,10 @@
           "ema-pullback-v1",
           "squeeze-breakout-v1",
           "bollinger-reversion-v1",
+          "xau-mtf-structure-momentum-v1",
+          "xau-trend-breakout-v2",
+          "xau-trend-pullback-v1",
+          "xau-volatility-expansion-retest-v1",
           "breakout-momentum-v1",
           "trend-structure-pullback-v2"
         ],
@@ -602,7 +918,11 @@
           "squeeze-breakout-v1",
           "trend-structure-pullback-v2",
           "breakout-momentum-v1",
-          "bollinger-reversion-v1"
+          "bollinger-reversion-v1",
+          "xau-mtf-structure-momentum-v1",
+          "xau-trend-breakout-v2",
+          "xau-trend-pullback-v1",
+          "xau-volatility-expansion-retest-v1"
         ],
         "walkForwardStability": [
           "squeeze-breakout-v1",
@@ -610,10 +930,18 @@
           "ema-pullback-v1",
           "trend-structure-pullback-v1",
           "trend-structure-pullback-v2",
-          "bollinger-reversion-v1"
+          "bollinger-reversion-v1",
+          "xau-mtf-structure-momentum-v1",
+          "xau-trend-breakout-v2",
+          "xau-trend-pullback-v1",
+          "xau-volatility-expansion-retest-v1"
         ],
         "costRobustness": [
           "bollinger-reversion-v1",
+          "xau-mtf-structure-momentum-v1",
+          "xau-trend-breakout-v2",
+          "xau-trend-pullback-v1",
+          "xau-volatility-expansion-retest-v1",
           "breakout-momentum-v1",
           "squeeze-breakout-v1",
           "trend-structure-pullback-v1",
@@ -626,7 +954,11 @@
           "breakout-momentum-v1",
           "trend-structure-pullback-v2",
           "trend-structure-pullback-v1",
-          "bollinger-reversion-v1"
+          "bollinger-reversion-v1",
+          "xau-mtf-structure-momentum-v1",
+          "xau-trend-breakout-v2",
+          "xau-trend-pullback-v1",
+          "xau-volatility-expansion-retest-v1"
         ],
         "overallResearch": [
           "squeeze-breakout-v1",
@@ -634,6 +966,10 @@
           "breakout-momentum-v1",
           "trend-structure-pullback-v1",
           "bollinger-reversion-v1",
+          "xau-mtf-structure-momentum-v1",
+          "xau-trend-breakout-v2",
+          "xau-trend-pullback-v1",
+          "xau-volatility-expansion-retest-v1",
           "trend-structure-pullback-v2"
         ]
       },
@@ -687,6 +1023,30 @@
             "holdoutExpectancyR": -0.4492,
             "holdoutTrades": 19,
             "holdoutPf": 0.4763
+          },
+          {
+            "strategyId": "xau-mtf-structure-momentum-v1",
+            "holdoutExpectancyR": 0,
+            "holdoutTrades": 0,
+            "holdoutPf": null
+          },
+          {
+            "strategyId": "xau-trend-breakout-v2",
+            "holdoutExpectancyR": 0,
+            "holdoutTrades": 0,
+            "holdoutPf": null
+          },
+          {
+            "strategyId": "xau-trend-pullback-v1",
+            "holdoutExpectancyR": 0,
+            "holdoutTrades": 0,
+            "holdoutPf": null
+          },
+          {
+            "strategyId": "xau-volatility-expansion-retest-v1",
+            "holdoutExpectancyR": 0,
+            "holdoutTrades": 0,
+            "holdoutPf": null
           }
         ]
       },
@@ -731,6 +1091,30 @@
             "holdoutExpectancyR": -0.4724,
             "holdoutTrades": 19,
             "holdoutPf": 0.4622
+          },
+          {
+            "strategyId": "xau-mtf-structure-momentum-v1",
+            "holdoutExpectancyR": 0,
+            "holdoutTrades": 0,
+            "holdoutPf": null
+          },
+          {
+            "strategyId": "xau-trend-breakout-v2",
+            "holdoutExpectancyR": 0,
+            "holdoutTrades": 0,
+            "holdoutPf": null
+          },
+          {
+            "strategyId": "xau-trend-pullback-v1",
+            "holdoutExpectancyR": 0,
+            "holdoutTrades": 0,
+            "holdoutPf": null
+          },
+          {
+            "strategyId": "xau-volatility-expansion-retest-v1",
+            "holdoutExpectancyR": 0,
+            "holdoutTrades": 0,
+            "holdoutPf": null
           }
         ]
       },
@@ -775,6 +1159,30 @@
             "holdoutExpectancyR": -0.5046,
             "holdoutTrades": 19,
             "holdoutPf": 0.4431
+          },
+          {
+            "strategyId": "xau-mtf-structure-momentum-v1",
+            "holdoutExpectancyR": 0,
+            "holdoutTrades": 0,
+            "holdoutPf": null
+          },
+          {
+            "strategyId": "xau-trend-breakout-v2",
+            "holdoutExpectancyR": 0,
+            "holdoutTrades": 0,
+            "holdoutPf": null
+          },
+          {
+            "strategyId": "xau-trend-pullback-v1",
+            "holdoutExpectancyR": 0,
+            "holdoutTrades": 0,
+            "holdoutPf": null
+          },
+          {
+            "strategyId": "xau-volatility-expansion-retest-v1",
+            "holdoutExpectancyR": 0,
+            "holdoutTrades": 0,
+            "holdoutPf": null
           }
         ]
       },
@@ -819,6 +1227,30 @@
             "holdoutExpectancyR": -0.5527,
             "holdoutTrades": 19,
             "holdoutPf": 0.4148
+          },
+          {
+            "strategyId": "xau-mtf-structure-momentum-v1",
+            "holdoutExpectancyR": 0,
+            "holdoutTrades": 0,
+            "holdoutPf": null
+          },
+          {
+            "strategyId": "xau-trend-breakout-v2",
+            "holdoutExpectancyR": 0,
+            "holdoutTrades": 0,
+            "holdoutPf": null
+          },
+          {
+            "strategyId": "xau-trend-pullback-v1",
+            "holdoutExpectancyR": 0,
+            "holdoutTrades": 0,
+            "holdoutPf": null
+          },
+          {
+            "strategyId": "xau-volatility-expansion-retest-v1",
+            "holdoutExpectancyR": 0,
+            "holdoutTrades": 0,
+            "holdoutPf": null
           }
         ]
       },
@@ -863,6 +1295,30 @@
             "holdoutExpectancyR": -0.7904,
             "holdoutTrades": 19,
             "holdoutPf": 0.263
+          },
+          {
+            "strategyId": "xau-mtf-structure-momentum-v1",
+            "holdoutExpectancyR": 0,
+            "holdoutTrades": 0,
+            "holdoutPf": null
+          },
+          {
+            "strategyId": "xau-trend-breakout-v2",
+            "holdoutExpectancyR": 0,
+            "holdoutTrades": 0,
+            "holdoutPf": null
+          },
+          {
+            "strategyId": "xau-trend-pullback-v1",
+            "holdoutExpectancyR": 0,
+            "holdoutTrades": 0,
+            "holdoutPf": null
+          },
+          {
+            "strategyId": "xau-volatility-expansion-retest-v1",
+            "holdoutExpectancyR": 0,
+            "holdoutTrades": 0,
+            "holdoutPf": null
           }
         ]
       }
@@ -1098,6 +1554,150 @@
             "singleWindowDominated": false
           },
           "costDragHoldoutExpectancyR": 0
+        },
+        {
+          "strategyId": "xau-mtf-structure-momentum-v1",
+          "family": "trend_pullback",
+          "classification": "TOO_SPARSE",
+          "verdict": "TOO_SPARSE",
+          "costEdgeCase": "TOO_SPARSE_INCONCLUSIVE",
+          "zeroHoldout": {
+            "trades": 0,
+            "expectancyR": 0,
+            "profitFactor": null,
+            "netR": 0,
+            "sample": "VERY_LOW_SAMPLE"
+          },
+          "observedSpreadHoldout": {
+            "trades": 0,
+            "expectancyR": 0,
+            "profitFactor": null,
+            "netR": 0,
+            "sample": "VERY_LOW_SAMPLE"
+          },
+          "zeroDev": {
+            "trades": 0,
+            "expectancyR": 0
+          },
+          "wf": {
+            "windows": 0,
+            "percentPositiveExpectancy": 0,
+            "percentProfitFactorAboveOne": 0,
+            "medianExpectancyR": 0,
+            "worstExpectancyR": 0,
+            "bestExpectancyR": 0,
+            "totalOosTrades": 0,
+            "singleWindowDominated": false
+          },
+          "costDragHoldoutExpectancyR": 0
+        },
+        {
+          "strategyId": "xau-trend-breakout-v2",
+          "family": "breakout_momentum",
+          "classification": "TOO_SPARSE",
+          "verdict": "TOO_SPARSE",
+          "costEdgeCase": "TOO_SPARSE_INCONCLUSIVE",
+          "zeroHoldout": {
+            "trades": 0,
+            "expectancyR": 0,
+            "profitFactor": null,
+            "netR": 0,
+            "sample": "VERY_LOW_SAMPLE"
+          },
+          "observedSpreadHoldout": {
+            "trades": 0,
+            "expectancyR": 0,
+            "profitFactor": null,
+            "netR": 0,
+            "sample": "VERY_LOW_SAMPLE"
+          },
+          "zeroDev": {
+            "trades": 0,
+            "expectancyR": 0
+          },
+          "wf": {
+            "windows": 0,
+            "percentPositiveExpectancy": 0,
+            "percentProfitFactorAboveOne": 0,
+            "medianExpectancyR": 0,
+            "worstExpectancyR": 0,
+            "bestExpectancyR": 0,
+            "totalOosTrades": 0,
+            "singleWindowDominated": false
+          },
+          "costDragHoldoutExpectancyR": 0
+        },
+        {
+          "strategyId": "xau-trend-pullback-v1",
+          "family": "trend_pullback",
+          "classification": "TOO_SPARSE",
+          "verdict": "TOO_SPARSE",
+          "costEdgeCase": "TOO_SPARSE_INCONCLUSIVE",
+          "zeroHoldout": {
+            "trades": 0,
+            "expectancyR": 0,
+            "profitFactor": null,
+            "netR": 0,
+            "sample": "VERY_LOW_SAMPLE"
+          },
+          "observedSpreadHoldout": {
+            "trades": 0,
+            "expectancyR": 0,
+            "profitFactor": null,
+            "netR": 0,
+            "sample": "VERY_LOW_SAMPLE"
+          },
+          "zeroDev": {
+            "trades": 0,
+            "expectancyR": 0
+          },
+          "wf": {
+            "windows": 0,
+            "percentPositiveExpectancy": 0,
+            "percentProfitFactorAboveOne": 0,
+            "medianExpectancyR": 0,
+            "worstExpectancyR": 0,
+            "bestExpectancyR": 0,
+            "totalOosTrades": 0,
+            "singleWindowDominated": false
+          },
+          "costDragHoldoutExpectancyR": 0
+        },
+        {
+          "strategyId": "xau-volatility-expansion-retest-v1",
+          "family": "breakout_momentum",
+          "classification": "TOO_SPARSE",
+          "verdict": "TOO_SPARSE",
+          "costEdgeCase": "TOO_SPARSE_INCONCLUSIVE",
+          "zeroHoldout": {
+            "trades": 0,
+            "expectancyR": 0,
+            "profitFactor": null,
+            "netR": 0,
+            "sample": "VERY_LOW_SAMPLE"
+          },
+          "observedSpreadHoldout": {
+            "trades": 0,
+            "expectancyR": 0,
+            "profitFactor": null,
+            "netR": 0,
+            "sample": "VERY_LOW_SAMPLE"
+          },
+          "zeroDev": {
+            "trades": 0,
+            "expectancyR": 0
+          },
+          "wf": {
+            "windows": 0,
+            "percentPositiveExpectancy": 0,
+            "percentProfitFactorAboveOne": 0,
+            "medianExpectancyR": 0,
+            "worstExpectancyR": 0,
+            "bestExpectancyR": 0,
+            "totalOosTrades": 0,
+            "singleWindowDominated": false
+          },
+          "costDragHoldoutExpectancyR": 0
         }
       ],
       "rankings": {
@@ -1106,6 +1706,10 @@
           "breakout-momentum-v1",
           "trend-structure-pullback-v2",
           "bollinger-reversion-v1",
+          "xau-mtf-structure-momentum-v1",
+          "xau-trend-breakout-v2",
+          "xau-trend-pullback-v1",
+          "xau-volatility-expansion-retest-v1",
           "squeeze-breakout-v1",
           "ema-pullback-v1"
         ],
@@ -1115,7 +1719,11 @@
           "trend-structure-pullback-v2",
           "squeeze-breakout-v1",
           "ema-pullback-v1",
-          "bollinger-reversion-v1"
+          "bollinger-reversion-v1",
+          "xau-mtf-structure-momentum-v1",
+          "xau-trend-breakout-v2",
+          "xau-trend-pullback-v1",
+          "xau-volatility-expansion-retest-v1"
         ],
         "walkForwardStability": [
           "ema-pullback-v1",
@@ -1123,7 +1731,11 @@
           "breakout-momentum-v1",
           "squeeze-breakout-v1",
           "trend-structure-pullback-v1",
-          "trend-structure-pullback-v2"
+          "trend-structure-pullback-v2",
+          "xau-mtf-structure-momentum-v1",
+          "xau-trend-breakout-v2",
+          "xau-trend-pullback-v1",
+          "xau-volatility-expansion-retest-v1"
         ],
         "costRobustness": [
           "bollinger-reversion-v1",
@@ -1131,7 +1743,11 @@
           "ema-pullback-v1",
           "squeeze-breakout-v1",
           "trend-structure-pullback-v1",
-          "trend-structure-pullback-v2"
+          "trend-structure-pullback-v2",
+          "xau-mtf-structure-momentum-v1",
+          "xau-trend-breakout-v2",
+          "xau-trend-pullback-v1",
+          "xau-volatility-expansion-retest-v1"
         ],
         "tradeCountAdequacy": [
           "ema-pullback-v1",
@@ -1139,13 +1755,21 @@
           "trend-structure-pullback-v2",
           "breakout-momentum-v1",
           "trend-structure-pullback-v1",
-          "bollinger-reversion-v1"
+          "bollinger-reversion-v1",
+          "xau-mtf-structure-momentum-v1",
+          "xau-trend-breakout-v2",
+          "xau-trend-pullback-v1",
+          "xau-volatility-expansion-retest-v1"
         ],
         "overallResearch": [
           "trend-structure-pullback-v1",
           "breakout-momentum-v1",
           "trend-structure-pullback-v2",
           "bollinger-reversion-v1",
+          "xau-mtf-structure-momentum-v1",
+          "xau-trend-breakout-v2",
+          "xau-trend-pullback-v1",
+          "xau-volatility-expansion-retest-v1",
           "squeeze-breakout-v1",
           "ema-pullback-v1"
         ]
@@ -1387,6 +2011,150 @@
             "singleWindowDominated": false
           },
           "costDragHoldoutExpectancyR": 0.0306
+        },
+        {
+          "strategyId": "xau-mtf-structure-momentum-v1",
+          "family": "trend_pullback",
+          "classification": "TOO_SPARSE",
+          "verdict": "TOO_SPARSE",
+          "costEdgeCase": "TOO_SPARSE_INCONCLUSIVE",
+          "zeroHoldout": {
+            "trades": 0,
+            "expectancyR": 0,
+            "profitFactor": null,
+            "netR": 0,
+            "sample": "VERY_LOW_SAMPLE"
+          },
+          "observedSpreadHoldout": {
+            "trades": 0,
+            "expectancyR": 0,
+            "profitFactor": null,
+            "netR": 0,
+            "sample": "VERY_LOW_SAMPLE"
+          },
+          "zeroDev": {
+            "trades": 0,
+            "expectancyR": 0
+          },
+          "wf": {
+            "windows": 0,
+            "percentPositiveExpectancy": 0,
+            "percentProfitFactorAboveOne": 0,
+            "medianExpectancyR": 0,
+            "worstExpectancyR": 0,
+            "bestExpectancyR": 0,
+            "totalOosTrades": 0,
+            "singleWindowDominated": false
+          },
+          "costDragHoldoutExpectancyR": 0
+        },
+        {
+          "strategyId": "xau-trend-breakout-v2",
+          "family": "breakout_momentum",
+          "classification": "TOO_SPARSE",
+          "verdict": "TOO_SPARSE",
+          "costEdgeCase": "TOO_SPARSE_INCONCLUSIVE",
+          "zeroHoldout": {
+            "trades": 0,
+            "expectancyR": 0,
+            "profitFactor": null,
+            "netR": 0,
+            "sample": "VERY_LOW_SAMPLE"
+          },
+          "observedSpreadHoldout": {
+            "trades": 0,
+            "expectancyR": 0,
+            "profitFactor": null,
+            "netR": 0,
+            "sample": "VERY_LOW_SAMPLE"
+          },
+          "zeroDev": {
+            "trades": 0,
+            "expectancyR": 0
+          },
+          "wf": {
+            "windows": 0,
+            "percentPositiveExpectancy": 0,
+            "percentProfitFactorAboveOne": 0,
+            "medianExpectancyR": 0,
+            "worstExpectancyR": 0,
+            "bestExpectancyR": 0,
+            "totalOosTrades": 0,
+            "singleWindowDominated": false
+          },
+          "costDragHoldoutExpectancyR": 0
+        },
+        {
+          "strategyId": "xau-trend-pullback-v1",
+          "family": "trend_pullback",
+          "classification": "TOO_SPARSE",
+          "verdict": "TOO_SPARSE",
+          "costEdgeCase": "TOO_SPARSE_INCONCLUSIVE",
+          "zeroHoldout": {
+            "trades": 0,
+            "expectancyR": 0,
+            "profitFactor": null,
+            "netR": 0,
+            "sample": "VERY_LOW_SAMPLE"
+          },
+          "observedSpreadHoldout": {
+            "trades": 0,
+            "expectancyR": 0,
+            "profitFactor": null,
+            "netR": 0,
+            "sample": "VERY_LOW_SAMPLE"
+          },
+          "zeroDev": {
+            "trades": 0,
+            "expectancyR": 0
+          },
+          "wf": {
+            "windows": 0,
+            "percentPositiveExpectancy": 0,
+            "percentProfitFactorAboveOne": 0,
+            "medianExpectancyR": 0,
+            "worstExpectancyR": 0,
+            "bestExpectancyR": 0,
+            "totalOosTrades": 0,
+            "singleWindowDominated": false
+          },
+          "costDragHoldoutExpectancyR": 0
+        },
+        {
+          "strategyId": "xau-volatility-expansion-retest-v1",
+          "family": "breakout_momentum",
+          "classification": "TOO_SPARSE",
+          "verdict": "TOO_SPARSE",
+          "costEdgeCase": "TOO_SPARSE_INCONCLUSIVE",
+          "zeroHoldout": {
+            "trades": 0,
+            "expectancyR": 0,
+            "profitFactor": null,
+            "netR": 0,
+            "sample": "VERY_LOW_SAMPLE"
+          },
+          "observedSpreadHoldout": {
+            "trades": 0,
+            "expectancyR": 0,
+            "profitFactor": null,
+            "netR": 0,
+            "sample": "VERY_LOW_SAMPLE"
+          },
+          "zeroDev": {
+            "trades": 0,
+            "expectancyR": 0
+          },
+          "wf": {
+            "windows": 0,
+            "percentPositiveExpectancy": 0,
+            "percentProfitFactorAboveOne": 0,
+            "medianExpectancyR": 0,
+            "worstExpectancyR": 0,
+            "bestExpectancyR": 0,
+            "totalOosTrades": 0,
+            "singleWindowDominated": false
+          },
+          "costDragHoldoutExpectancyR": 0
         }
       ],
       "rankings": {
@@ -1394,6 +2162,10 @@
           "trend-structure-pullback-v1",
           "breakout-momentum-v1",
           "bollinger-reversion-v1",
+          "xau-mtf-structure-momentum-v1",
+          "xau-trend-breakout-v2",
+          "xau-trend-pullback-v1",
+          "xau-volatility-expansion-retest-v1",
           "trend-structure-pullback-v2",
           "squeeze-breakout-v1",
           "ema-pullback-v1"
@@ -1404,7 +2176,11 @@
           "trend-structure-pullback-v2",
           "squeeze-breakout-v1",
           "ema-pullback-v1",
-          "bollinger-reversion-v1"
+          "bollinger-reversion-v1",
+          "xau-mtf-structure-momentum-v1",
+          "xau-trend-breakout-v2",
+          "xau-trend-pullback-v1",
+          "xau-volatility-expansion-retest-v1"
         ],
         "walkForwardStability": [
           "ema-pullback-v1",
@@ -1412,10 +2188,18 @@
           "breakout-momentum-v1",
           "squeeze-breakout-v1",
           "trend-structure-pullback-v1",
-          "trend-structure-pullback-v2"
+          "trend-structure-pullback-v2",
+          "xau-mtf-structure-momentum-v1",
+          "xau-trend-breakout-v2",
+          "xau-trend-pullback-v1",
+          "xau-volatility-expansion-retest-v1"
         ],
         "costRobustness": [
           "bollinger-reversion-v1",
+          "xau-mtf-structure-momentum-v1",
+          "xau-trend-breakout-v2",
+          "xau-trend-pullback-v1",
+          "xau-volatility-expansion-retest-v1",
           "breakout-momentum-v1",
           "squeeze-breakout-v1",
           "ema-pullback-v1",
@@ -1428,12 +2212,20 @@
           "trend-structure-pullback-v2",
           "breakout-momentum-v1",
           "trend-structure-pullback-v1",
-          "bollinger-reversion-v1"
+          "bollinger-reversion-v1",
+          "xau-mtf-structure-momentum-v1",
+          "xau-trend-breakout-v2",
+          "xau-trend-pullback-v1",
+          "xau-volatility-expansion-retest-v1"
         ],
         "overallResearch": [
           "trend-structure-pullback-v1",
           "breakout-momentum-v1",
           "bollinger-reversion-v1",
+          "xau-mtf-structure-momentum-v1",
+          "xau-trend-breakout-v2",
+          "xau-trend-pullback-v1",
+          "xau-volatility-expansion-retest-v1",
           "trend-structure-pullback-v2",
           "squeeze-breakout-v1",
           "ema-pullback-v1"
