@@ -169,6 +169,10 @@ export function screenContractFromInfo(info: Mt5SymbolInfo): ScreenSymbolContrac
 /**
  * Simulated instrument for research backtests. Volume limits are deliberately wide so
  * risk-based sizing never rejects signals; this is not broker-verified metadata.
+ *
+ * `verified: true` only lets the backtest sizing service accept it (it refuses unverified
+ * instruments, which made every screen row 0 trades). It is never used for execution;
+ * `source: "RESEARCH_SCREEN"` marks it as research-only, like xauUsdResearchInstrument.
  */
 export function screenResearchInstrument(
   spec: ScreenSymbolSpec,
@@ -180,7 +184,7 @@ export function screenResearchInstrument(
   return {
     symbol: spec.symbol,
     enabled: true,
-    verified: false,
+    verified: true,
     contractSize: usable(contract?.contractSize) ? contract.contractSize : spec.defaults.contractSize,
     volumeStep: 0.01,
     minVolume: 0.01,

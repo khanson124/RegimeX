@@ -18,8 +18,10 @@ import {
   getScreenSymbolSpec,
   normalizeBrokerSymbolName,
   resolveScreenBrokerSymbol,
+  SCREEN_SYMBOL_SPECS,
   screenResearchInstrument
 } from "./symbolScreenSpecs.js";
+import { DefaultPositionSizingService } from "../execution/positionSizing.js";
 
 const MIN = 60_000;
 const WEEK = 7 * 24 * 60 * MIN;
@@ -160,7 +162,7 @@ describe("symbol screen specs", () => {
     expect(resolveScreenBrokerSymbol(getScreenSymbolSpec("XAGUSD"), symbols)).toBeNull();
   });
 
-  it("builds an unverified research instrument from the broker contract", () => {
+  it("builds a research-only instrument from the broker contract", () => {
     const spec = getScreenSymbolSpec("USDJPY");
     const inst = screenResearchInstrument(
       spec,
@@ -168,8 +170,25 @@ describe("symbol screen specs", () => {
       1.2,
       0.1
     );
-    expect(inst).toMatchObject({ symbol: "USDJPY", verified: false, tickValue: 0.64, spreadBps: 1.2, slippageBps: 0.1 });
+    expect(inst).toMatchObject({ symbol: "USDJPY", source: "RESEARCH_SCREEN", tickValue: 0.64, spreadBps: 1.2, slippageBps: 0.1 });
     expect(screenResearchInstrument(spec, null, 1, 0).tickValue).toBe(spec.defaults.tickValue);
+  });
+
+  it("produces instruments the backtest sizing service accepts", () => {
+    for (const spec of SCREEN_SYMBOL_SPECS) {
+      const inst = screenResearchInstrument(spec, null, 1, 0.1);
+      const price = 1 / spec.defaults.tickSize >= 1000 ? 1.1 : 100;
+      const sizing = new DefaultPositionSizingService().calculate({
+        equity: 10_000,
+        direction: "BUY",
+        entryPrice: price,
+        stopLoss: price * 0.998,
+        riskPerTradePercent: 0.5,
+        instrument: inst
+      });
+      expect(sizing.rejectionReasons, spec.symbol).toEqual([]);
+      expect(sizing.success, spec.symbol).toBe(true);
+    }
   });
 });
 
