@@ -339,7 +339,9 @@ describe("mt5CfdRuntime telegram hook placement", () => {
     expect(src).toContain("notifyRejected");
     expect(src).toContain("notifyClosed");
 
-    const rejectIdx = src.indexOf("if (!result.accepted || !result.position)");
+    // The open-retry loop only breaks out on an accepted broker open; everything
+    // after this guard (until notifyOpened) is the rejection path.
+    const rejectIdx = src.indexOf("if (result.accepted && result.position) {");
     const openedNotifyIdx = src.indexOf("this.telegram.notifyOpened");
     const rejectedNotifyIdx = src.indexOf("this.telegram.notifyRejected({", rejectIdx);
     expect(rejectIdx).toBeGreaterThan(-1);

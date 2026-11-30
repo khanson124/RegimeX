@@ -199,6 +199,9 @@ export class CfdBacktester {
             netPnl: use.netPnl,
             grossPnl: use.grossPnl,
             grossR: use.grossR,
+            // R is measured against the actual loss-at-stop after volume
+            // normalization (what the simulator used), not the pre-rounding budget.
+            initialRiskAmount: use.initialRiskAmount,
             netR: use.netR,
             outcome: profit > 0 ? "WIN" : profit < 0 ? "LOSS" : "PUSH",
             closeReason,
@@ -383,6 +386,7 @@ export class CfdBacktester {
         netPnl: use.netPnl,
         grossPnl: use.grossPnl,
         grossR: use.grossR,
+        initialRiskAmount: use.initialRiskAmount,
         netR: use.netR,
         outcome: profit > 0 ? "WIN" : profit < 0 ? "LOSS" : "PUSH",
         closeReason: "STRATEGY_EXIT",
